@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ApiYou",
+        "data": {
+          "username": "Identifiant ApiFire",
+          "password": "Mot de passe",
+          "stove_id": "ID du poêle"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Identifiants incorrects"
+    }
+  }
+}

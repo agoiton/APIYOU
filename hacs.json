@@ -1,0 +1,5 @@
+{
+  "name": "ApiYou",
+  "render_readme": true,
+  "domains": ["sensor", "switch", "number"]
+}
